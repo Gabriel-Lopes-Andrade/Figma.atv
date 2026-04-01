@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LunchUp</title>
+
+</head>
+<body>
+
+<div class="phone">
+
+  <!-- ========== FRAME 0: LOGIN ========== -->
+  <div id="login" class="pagina ativa">
+    <h1>LUNCHUP</h1>
+    <input type="email" placeholder="E-mail" />
+    <input type="password" placeholder="Senha" />
+    <button onclick="irPara('home')">ENTRAR</button>
+  </div>
+
+  <!-- ========== FRAME 1: HOME ========== -->
+  <div id="home" class="pagina">
+
+    <div class="topbar">
+      <span>LUNCHUP</span>
+      <div class="avatar" onclick="irPara('perfil')">V</div>
+    </div>
+
+    <div class="search-bar">
+      <input type="text" placeholder="🔍 Buscar prato..." />
+    </div>
+
+    <div class="section-title">Pratos do Dia</div>
+
+    <!-- Prato 1 -->
+    <div class="card-prato">
+      <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=200&q=80" alt="Prato" />
+      <div class="card-info">
+        <div class="nome">Feijoada Completa</div>
+        <div class="desc">Feijão preto, costela, linguiça e acompanhamentos</div>
+        <div class="preco">R$ 37,90</div>
+      </div>
+    </div>
+    <button class="btn-adicionar">Adicionar ao carrinho</button>
+
+    <!-- Prato 2 -->
+    <div class="card-prato">
+      <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=200&q=80" alt="Prato" />
+      <div class="card-info">
+        <div class="nome">Frango Grelhado com Legumes</div>
+        <div class="desc">Peito de frango, brócolis, cenoura e arroz integral</div>
+        <div class="preco">R$ 29,90</div>
+      </div>
+    </div>
+    <button class="btn-adicionar">Adicionar ao carrinho</button>
+
+    <!-- Prato 3 -->
+    <div class="card-prato">
+      <img src="https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb?w=200&q=80" alt="Prato" />
+      <div class="card-info">
+        <div class="nome">Macarronada à Bolonhesa</div>
+        <div class="desc">Massa artesanal com molho bolonhesa e queijo parmesão</div>
+        <div class="preco">R$ 27,00</div>
+      </div>
+    </div>
+    <button class="btn-adicionar">Adicionar ao carrinho</button>
+
+    <!-- Nav -->
+    <div class="nav-bar">
+      <button class="ativo">🏠 Início</button>
+      <button onclick="irPara('perfil')">👤 Perfil</button>
+    </div>
+  </div>
+
+  <!-- ========== FRAME 9: PERFIL ========== -->
+  <div id="perfil" class="pagina">
+
+    <div class="perfil-header">
+      <div class="perfil-avatar">V</div>
+      <div>
+        <div class="perfil-nome">Vishal Khadok</div>
+        <div class="perfil-sub">1 Venda Aqui Posto</div>
+      </div>
+    </div>
+
+    <ul class="perfil-menu">
+      <li onclick="irPara('info')">
+        👤 Informações Pessoais <span>›</span>
+      </li>
+    </ul>
+
+    <button class="btn-sair" onclick="irPara('login')">SAIR</button>
+
+    <div class="nav-bar">
+      <button onclick="irPara('home')">🏠 Início</button>
+      <button class="ativo">👤 Perfil</button>
+    </div>
+  </div>
+
+  <!-- ========== FRAME 10: INFO PESSOAL ========== -->
+  <div id="info" class="pagina">
+
+    <div class="info-topbar">
+      <button class="voltar-btn" onclick="irPara('perfil')">←</button>
+      <span class="titulo">Profile</span>
+    </div>
+
+    <div class="info-campo">
+      <div class="label">Nome:</div>
+      <div class="valor">Vishal Khadok</div>
+    </div>
+
+    <div class="info-campo">
+      <div class="label">EMAIL:</div>
+      <div class="valor">Khadokgoat@gmail.com</div>
+    </div>
+
+    <div class="info-campo">
+      <div class="label">Endereço:</div>
+      <div class="valor">RUA dos BOBOS n°0</div>
+    </div>
+
+    <button class="btn-voltar-info" onclick="irPara('perfil')">Voltar</button>
+
+  </div>
+
+</div><!-- fim .phone -->
+
+
+
+<!-- ========== JAVASCRIPT ========== -->
+<script>
+  function irPara(pagina) {
+    // Esconde todas as páginas
+    document.querySelectorAll('.pagina').forEach(p => p.classList.remove('ativa'));
+    // Mostra a página desejada
+    document.getElementById(pagina).classList.add('ativa');
+  }
+</script>
+
+<!--Devido a perca do arq original, fui auxiliado para refazer as páginas conforme  os exemplos qe eu tinha salvo do FIGMA, HTML (PROTÓTIPO) mais rapidamente-->
+
+</body>
+</html>
